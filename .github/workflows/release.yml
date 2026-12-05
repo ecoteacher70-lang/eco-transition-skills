@@ -21,4 +21,4 @@ jobs:
           gh release view "$TAG" >/dev/null 2>&1 \
             && gh release upload "$TAG" eco-transition-lesson.zip --clobber \
             || gh release create "$TAG" eco-transition-lesson.zip --title "$TAG — 생태전환교육 수업 설계 스킬" \
-                 --notes "eco-transition-lesson.zip 을 받아 claude.ai › 설정 › 기능 › 스킬 › 스킬 올리기에 그대로 올리세요. / Download eco-transition-lesson.zip and upload it in claude.ai › Settings › Capabilities › Skills."
+                 --notes "eco-transition-lesson.zip 을 받아 claude.ai 사용자 지정 › 스킬(claude.ai/customize/skills)에서 + › 스킬 만들기 › 스킬 올리기로 그대로 올리세요(설정 › 기능의 파일 생성 및 편집을 먼저 켬). / Download eco-transition-lesson.zip, turn on Code execution and file creation (Settings › Capabilities), then upload it at claude.ai/customize/skills: + › Create skill › Upload a skill."
