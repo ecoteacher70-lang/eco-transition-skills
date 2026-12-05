@@ -1,0 +1,24 @@
+name: 스킬 zip을 Releases에 올리기
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: zip 만들기
+        run: cd skills && zip -r ../eco-transition-lesson.zip eco-transition-lesson
+      - name: Releases에 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          case "$TAG" in v*) ;; *) TAG="v$(jq -r .version .claude-plugin/plugin.json)";; esac
+          gh release view "$TAG" >/dev/null 2>&1 \
+            && gh release upload "$TAG" eco-transition-lesson.zip --clobber \
+            || gh release create "$TAG" eco-transition-lesson.zip --title "$TAG — 생태전환교육 수업 설계 스킬" \
+                 --notes "eco-transition-lesson.zip 을 받아 claude.ai › 설정 › 기능 › 스킬 › 스킬 올리기에 그대로 올리세요. / Download eco-transition-lesson.zip and upload it in claude.ai › Settings › Capabilities › Skills."

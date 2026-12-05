@@ -20,7 +20,7 @@ Claude에게 「3학년 생태소양 수업 1차시 지도안 짜 줘」, 「탄
 ## 내려받아 쓰는 법
 
 ### 1. claude.ai 에서 (가장 쉬움)
-1. 오른쪽 **Releases**에서 `eco-transition-lesson.zip`을 받습니다.
+1. **[eco-transition-lesson.zip 받기](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip)** (오른쪽 **Releases**에도 있습니다). 또는 누리집 [Claude 스킬 받기](https://www.ecoteacher.co.kr/ko/claude-skill) 쪽에서 받습니다.
 2. claude.ai › 설정 › 기능(Capabilities) › 스킬 › **스킬 올리기**에 zip을 그대로 올립니다.
 
 ### 2. Download ZIP
@@ -45,6 +45,6 @@ A **Claude skill** for designing elementary **eco-transition, environmental and 
 - **Covers**: unit design (backward design), lesson plans, worksheets, classroom lesson screens, single-point rubrics and self-assessment.
 - Content is written in Korean; Claude can apply it in any language.
 
-**Install**: download `eco-transition-lesson.zip` from Releases and upload it in claude.ai › Settings › Capabilities › Skills, or use the Claude Code plugin commands above.
+**Install**: download [`eco-transition-lesson.zip`](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip) (also in Releases) and upload it in claude.ai › Settings › Capabilities › Skills, or use the Claude Code plugin commands above.
 
 Website: https://www.ecoteacher.co.kr · License: CC BY-NC-SA 4.0
