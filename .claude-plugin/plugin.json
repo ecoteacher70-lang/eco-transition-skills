@@ -1,7 +1,7 @@
 {
   "name": "eco-transition-skills",
   "description": "초등 생태전환교육 · 탄소중립 수업 설계 스킬 (2022 개정 교육과정 · 책임윤리 · 마자노 · ESD) — Eco-transition education lesson design skill for elementary teachers",
-  "version": "1.64",
+  "version": "1.65",
   "author": { "name": "생태전환책임윤리연구소 (Eco-Transition Responsibility Ethics Institute)", "url": "https://www.ecoteacher.co.kr" },
   "homepage": "https://www.ecoteacher.co.kr",
   "repository": "https://github.com/ecoteacher70-lang/eco-transition-skills",
