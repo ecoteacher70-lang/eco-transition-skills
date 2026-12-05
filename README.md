@@ -19,14 +19,19 @@ Claude에게 「3학년 생태소양 수업 1차시 지도안 짜 줘」, 「탄
 
 ## 내려받아 쓰는 법
 
-### 1. claude.ai 에서 (가장 쉬움)
-1. **[eco-transition-lesson.zip 받기](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip)** (오른쪽 **Releases**에도 있습니다). 또는 누리집 [Claude 스킬 받기](https://www.ecoteacher.co.kr/ko/claude-skill) 쪽에서 받습니다.
-2. 먼저 claude.ai › 설정 › 기능(Capabilities)에서 **파일 생성 및 편집**(Code execution and file creation)을 켭니다.
-3. [claude.ai/customize/skills](https://claude.ai/customize/skills)(**사용자 지정** › **스킬**)에서 **+** › **스킬 만들기** › **스킬 올리기**를 누르고 zip을 풀지 않은 채 그대로 올립니다.
+### 1. claude.ai 플러그인으로 (가장 쉬움)
+1. claude.ai 왼쪽 **플러그인** › 오른쪽 위 **추가 ⌄** › **마켓플레이스 추가** › **저장소에서 추가**를 누릅니다.
+2. 이 저장소 주소 `https://github.com/ecoteacher70-lang/eco-transition-skills` 를 넣습니다.
+3. **내 마켓플레이스에서**에 보이는 **eco-transition-skills**를 눌러 설치합니다.
 4. 새 대화에서 「3학년 생태소양 1차시 지도안 짜 줘」처럼 부탁하면 스킬이 저절로 쓰입니다.
 
-### 2. Download ZIP
-저장소 첫 화면 초록 **Code** 단추 › **Download ZIP** → `skills/eco-transition-lesson` 폴더를 씁니다.
+저장소로 설치하면 새 판이 나올 때 다시 받지 않아도 됩니다.
+
+### 2. zip 파일로
+1. **[eco-transition-skills-plugin.zip 받기](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-skills-plugin.zip)** (오른쪽 **Releases**에도 있습니다)
+2. claude.ai **플러그인** › **추가 ⌄** › **플러그인 업로드**에 zip을 풀지 않은 채 올립니다.
+
+화면 판에 따라 **사용자 지정 › 스킬**(claude.ai/customize/skills)에 「스킬 올리기」가 있으면, 스킬만 든 [eco-transition-lesson.zip](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip)을 거기에 올려도 됩니다. 이 길은 화면 판에 따라 없을 수 있습니다. 누리집 [Claude 스킬 받기](https://www.ecoteacher.co.kr/ko/claude-skill) 쪽에서도 받을 수 있습니다.
 
 ### 3. Claude Code 플러그인
 ```
@@ -47,6 +52,9 @@ A **Claude skill** for designing elementary **eco-transition, environmental and 
 - **Covers**: unit design (backward design), lesson plans, worksheets, classroom lesson screens, single-point rubrics and self-assessment.
 - Content is written in Korean; Claude can apply it in any language.
 
-**Install**: download [`eco-transition-lesson.zip`](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip) (also in Releases) then on claude.ai turn on **Code execution and file creation** (Settings › Capabilities), open [claude.ai/customize/skills](https://claude.ai/customize/skills) (Customize › Skills) and choose **+** › **Create skill** › **Upload a skill** with the zip as is. Or use the Claude Code plugin commands above.
+**Install**
+1. On claude.ai open **Plugins** › **Add ⌄** › **Add marketplace** › **Add from repository**, enter `https://github.com/ecoteacher70-lang/eco-transition-skills`, then install **eco-transition-skills** from your marketplaces.
+2. Or download [`eco-transition-skills-plugin.zip`](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-skills-plugin.zip) (also in Releases) and use **Plugins** › **Add ⌄** › **Upload plugin**. If your Claude shows an upload button under Customize › Skills, you can upload the skill-only [`eco-transition-lesson.zip`](https://github.com/ecoteacher70-lang/eco-transition-skills/raw/main/dist/eco-transition-lesson.zip) there instead; that screen may not exist in every version.
+3. In Claude Code, use the plugin commands above.
 
 Website: https://www.ecoteacher.co.kr · License: CC BY-NC-SA 4.0
